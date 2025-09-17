@@ -1,0 +1,49 @@
+{
+    "resourceType": "Bundle",
+    "id": "e642bc4d-f181-4ea8-8cad-2085eef1e060",
+    "meta": {
+        "lastUpdated": "2025-09-17T07:56:31.282+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Observation?code=http%3A%2F%2Floinc.org%7C8310-5&subject=Patient%2F810318"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Observation/810322",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "810322",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-17T07:49:40.590+00:00",
+                    "source": "#dM4gnULQTIb1xdsC"
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "8310-5",
+                            "display": "Body temperature"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/810318"
+                },
+                "valueQuantity": {
+                    "value": 38.5,
+                    "unit": "°C"
+                }
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}
