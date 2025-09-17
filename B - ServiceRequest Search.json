@@ -1,0 +1,51 @@
+{
+    "resourceType": "Bundle",
+    "id": "9025f9ca-8189-49d1-b6f0-ee9aba8690a9",
+    "meta": {
+        "lastUpdated": "2025-09-17T07:59:55.901+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/ServiceRequest?subject=Patient%2F810318"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/ServiceRequest/810325",
+            "resource": {
+                "resourceType": "ServiceRequest",
+                "id": "810325",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-17T07:49:40.590+00:00",
+                    "source": "#dM4gnULQTIb1xdsC"
+                },
+                "status": "active",
+                "intent": "order",
+                "code": {
+                    "concept": {
+                        "coding": [
+                            {
+                                "system": "http://snomed.info/sct",
+                                "code": "168731009",
+                                "display": "Chest X-ray"
+                            }
+                        ]
+                    }
+                },
+                "subject": {
+                    "reference": "Patient/810318"
+                },
+                "encounter": {
+                    "reference": "Encounter/810320"
+                }
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}
