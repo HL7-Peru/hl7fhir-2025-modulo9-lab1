@@ -1,0 +1,1 @@
+https://hapi.fhir.org/baseR5/Observation?code=http://loinc.org|8310-5&subject=Patient/810245
