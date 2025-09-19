@@ -1,0 +1,1 @@
+https://hapi.fhir.org/baseR5/Condition?subject=Patient/810245
