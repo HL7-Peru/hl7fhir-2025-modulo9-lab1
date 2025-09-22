@@ -1,0 +1,41 @@
+{
+    "resourceType": "Bundle",
+    "id": "704f30db-0ae8-4ffa-acfd-49226a7f35e3",
+    "meta": {
+        "lastUpdated": "2025-09-22T22:21:16.704+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "http://192.168.40.13:8080/fhir/Patient?family=Perez&given=Ana"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "http://192.168.40.13:8080/fhir/Patient/1",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "1",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-22T22:09:44.711+00:00"
+                },
+                "name": [
+                    {
+                        "family": "Pérez",
+                        "given": [
+                            "Ana"
+                        ]
+                    }
+                ],
+                "gender": "female",
+                "birthDate": "1980-02-12"
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}

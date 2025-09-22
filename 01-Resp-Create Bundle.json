@@ -1,0 +1,229 @@
+{
+    "resourceType": "Bundle",
+    "id": "f06fd8cd-c0e9-4ad8-b7bc-84a14014109d",
+    "type": "transaction-response",
+    "link": [
+        {
+            "relation": "self",
+            "url": "http://192.168.40.13:8080/fhir"
+        }
+    ],
+    "entry": [
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Patient/1/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Patient/1/_history/1\". Took 331ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Practitioner/2/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Practitioner/2/_history/1\". Took 9ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Encounter/3/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Encounter/3/_history/1\". Took 49ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Condition/4/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Condition/4/_history/1\". Took 8ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Observation/5/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Observation/5/_history/1\". Took 29ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "Observation/6/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"Observation/6/_history/1\". Took 5ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "MedicationRequest/7/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"MedicationRequest/7/_history/1\". Took 6ms."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "response": {
+                "status": "201 Created",
+                "location": "ServiceRequest/8/_history/1",
+                "etag": "1",
+                "lastModified": "2025-09-22T22:09:44.711+00:00",
+                "outcome": {
+                    "resourceType": "OperationOutcome",
+                    "issue": [
+                        {
+                            "severity": "information",
+                            "code": "informational",
+                            "details": {
+                                "coding": [
+                                    {
+                                        "system": "https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code",
+                                        "code": "SUCCESSFUL_CREATE",
+                                        "display": "Create succeeded."
+                                    }
+                                ]
+                            },
+                            "diagnostics": "Successfully created resource \"ServiceRequest/8/_history/1\". Took 4ms."
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
